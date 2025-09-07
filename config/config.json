@@ -1,0 +1,41 @@
+{
+  "main": {
+    "name": "Main Server",
+    "rendezvous_server": "192.168.1.2:21116",
+    "nat_type": 1,
+    "serial": 0,
+    "options": {
+      "allow-linux-headless": "Y",
+      "custom-rendezvous-server": "192.168.1.2",
+      "local-ip-addr": "192.168.1.9",
+      "direct-server": "Y",
+      "key": "REPLACE_WITH_YOUR_SERVER_KEY",
+      "verification-method": "use-permanent-password"
+    }
+  },
+  "backups": [
+    {
+      "name": "Backup Server 1",
+      "rendezvous_server": "10.0.0.100:21116",
+      "nat_type": 1,
+      "serial": 0,
+      "options": {
+        "allow-linux-headless": "Y",
+        "custom-rendezvous-server": "10.0.0.100",
+        "local-ip-addr": "192.168.1.9",
+        "direct-server": "Y",
+        "key": "REPLACE_WITH_YOUR_BACKUP_KEY",
+        "verification-method": "use-permanent-password"
+      }
+    }
+  ],
+  "settings": {
+    "ping_interval": 5,
+    "switch_timeout": 30,
+    "ping_threshold": 100,
+    "rustdesk_config_path": "~/.config/rustdesk/RustDesk2.toml",
+    "log_file": "rustdesk_switcher.log",
+    "ping_timeout": 3,
+    "ping_history_size": 6
+  }
+}
